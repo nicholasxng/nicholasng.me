@@ -97,58 +97,29 @@
   }
 }
 
+@property --angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes rotate-angle {
+  to {
+    --angle: 360deg;
+  }
+}
+
 @layer components {
   .material-symbols-outlined {
     font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
   }
   .bento-card {
     position: relative;
-    border: 1px solid theme('colors.on-surface');
+    border: 1px solid var(--color-on-surface);
     transition: all 0.3s ease;
   }
 
-  /* Rotating glow border stroke with outer drop-shadow on hover & focus */
-  .bento-card::after {
-    content: '';
-    position: absolute;
-    inset: -2px;
-    padding: 2px;
-    z-index: 10;
-    background: conic-gradient(
-      from var(--angle),
-      transparent 55deg,
-      var(--color-primary) 95deg,
-      transparent 135deg
-    );
-    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-    -webkit-mask-composite: xor;
-    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-    mask-composite: exclude;
-    pointer-events: none;
-    animation: rotate-angle 6s linear infinite;
-    opacity: 0;
-    transition: opacity 0.3s ease;
-    filter: drop-shadow(0 0 8px var(--color-primary));
-  }
-
-  .bento-card:hover::after,
-  .bento-card:focus-within::after {
-    opacity: 1;
-  }
-
   /* ── Welcome-back glow ring (refined for agency UI standards) ── */
-  @property --angle {
-    syntax: '<angle>';
-    initial-value: 0deg;
-    inherits: false;
-  }
-
-  @keyframes rotate-angle {
-    to {
-      --angle: 360deg;
-    }
-  }
-
   .glow-ring {
     position: relative;
     padding: 2px;
@@ -182,9 +153,6 @@
   /* ── 🚀 SUPER GIGGLES MODE: Glow ring around interactive elements on hover & keyboard focus ── */
   a:not(#mobile-menu a),
   button,
-  .bento-card,
-  input,
-  header,
   span.font-label-caps {
     position: relative;
   }
@@ -195,8 +163,6 @@
   button:focus-visible::after,
   .bento-card:hover::after,
   .bento-card:focus-within::after,
-  input:hover::after,
-  input:focus-visible::after,
   span.font-label-caps:hover::after {
     content: '';
     position: absolute;
@@ -219,5 +185,3 @@
     filter: drop-shadow(0 0 8px var(--color-primary));
   }
 }
-
-

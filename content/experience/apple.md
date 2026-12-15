@@ -10,7 +10,7 @@ weight: 4
 tags: ["Infrastructure", "Stakeholder Management", "Leadership"]
 cardColSpan: "md:col-span-8"
 ---
-### Revolutionizing Data Management at Apple: Streamlining Sales and Enhancing Global Collaboration
+# Revolutionizing Data Management at Apple: Streamlining Sales and Enhancing Global Collaboration
 
 Facing significant challenges in data integration and quality, my role as the program manager for Core Data Management supporting Worldwide Sales involved unifying siloed data sources into a centralized repository. This effort was crucial for providing a comprehensive view and ensuring data reliability through strict quality controls and governance policies.
 

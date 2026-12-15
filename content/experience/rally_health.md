@@ -11,7 +11,7 @@ tags: ["Agile Methodologies", "DevOps", "Member Engagement"]
 cardColSpan: "md:col-span-5"
 cardAccentColor: "text-primary"
 ---
-### Transforming Healthcare at Rally Health: Leading Through Innovation and Resilience
+# Transforming Healthcare at Rally Health: Leading Through Innovation and Resilience
 
 At Rally Health, my tenure was marked by transformative challenges that propelled our healthcare solutions to unprecedented levels. As I navigated through these endeavors, the intricacy of our systems and the grandeur of our ambitions compelled me to innovate and adapt relentlessly.
 

@@ -1,6 +1,6 @@
 <aside class="w-full lg:w-1/3 flex flex-col gap-4">
     {{ $currentPage := . }}
-    {{ $xp := (where .Site.RegularPages.ByDate.Reverse "Type" "experience") }}
+    {{ $xp := (where .Site.RegularPages.ByWeight.Reverse "Type" "experience") }}
     {{ range $xp }}
     {{ $active := eq .RelPermalink $currentPage.RelPermalink }}
     <a class="block p-4 border-l-4 {{ if $active }}border-on-surface bg-primary-container text-on-primary-container shadow-[4px_4px_0px_0px_rgba(28,27,27,1)] {{ else }}border-transparent hover:border-primary-container group{{ end }} transition-all cursor-pointer" href="{{ .RelPermalink }}">

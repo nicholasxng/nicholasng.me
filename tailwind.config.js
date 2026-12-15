@@ -71,13 +71,13 @@ module.exports = {
         "stack-md": "1.5rem"
       },
       fontFamily: {
-        "body-md": ["Work Sans"],
-        "button": ["Space Grotesk"],
-        "headline-lg": ["Epilogue"],
-        "headline-xl": ["Epilogue"],
-        "body-lg": ["Work Sans"],
-        "label-caps": ["Space Grotesk"],
-        "headline-md": ["Epilogue"]
+        "body-md": ["Work Sans", "sans-serif"],
+        "button": ["Space Grotesk", "sans-serif"],
+        "headline-lg": ["Epilogue", "sans-serif"],
+        "headline-xl": ["Epilogue", "sans-serif"],
+        "body-lg": ["Work Sans", "sans-serif"],
+        "label-caps": ["Space Grotesk", "sans-serif"],
+        "headline-md": ["Epilogue", "sans-serif"]
       },
       fontSize: {
         "body-md": ["1rem", {"lineHeight": "1.6", "fontWeight": "400"}],

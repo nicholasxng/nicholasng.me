@@ -18,7 +18,7 @@
         </p>
     </div>
     <div class="flex flex-col sm:flex-row gap-4 mb-section-gap">
-        <a href="https://linkedin.com/in/nicholasng" target="_blank" class="bg-on-surface text-surface px-8 py-4 font-button text-button hover:bg-primary-container hover:text-on-primary-container transition-colors border-2 border-on-surface flex items-center justify-center gap-2 group">
+        <a href="{{ .Site.Params.social.linkedin | default "https://www.linkedin.com/in/nicholasxng" }}" target="_blank" rel="noopener noreferrer" class="bg-on-surface text-surface px-8 py-4 font-button text-button hover:bg-primary-container hover:text-on-primary-container transition-colors border-2 border-on-surface flex items-center justify-center gap-2 group">
             <span class="material-symbols-outlined">work</span>
             LINKEDIN
             <span class="material-symbols-outlined ml-2 group-hover:translate-x-1 transition-transform">arrow_forward</span>

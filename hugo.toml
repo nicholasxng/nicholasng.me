@@ -58,7 +58,7 @@ theme = "adritian-free-hugo-theme"
 
   # Google Analytics 4 measurement ID
   googleAnalyticsID = "G-XZYZVHPS31"
-  homepageExperienceCount = 6
+  homepageExperienceCount = 4
   
   [params.logo]
     text1 = "nicholas"
@@ -69,6 +69,6 @@ theme = "adritian-free-hugo-theme"
       copyright = "© Nicholas Ng"
       
   [params.social]
-      linkedin = "https://www.linkedin.com/in/nicholasng"
+      linkedin = "https://www.linkedin.com/in/nicholasxng"
       github = "https://github.com/nicholasxng"
-      email = "mailto:hello@nicholasng.me"
+      email = "mailto:nicholas@nicholasng.me"

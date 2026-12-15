@@ -1,6 +1,7 @@
 # Hugo build output
 public/
-resources/_gen/
+resources/
+tmp/
 .hugo_build.lock
 
 # Node dependencies — never commit node_modules

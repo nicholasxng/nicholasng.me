@@ -6,7 +6,7 @@
         {{ range .Site.Menus.header }}
         <a class="font-label-caps text-label-caps uppercase text-on-surface hover:text-primary transition-colors" href="{{ .URL }}">{{ .Name }}</a>
         {{ end }}
-        <div class="glow-ring-hover hidden md:inline-flex">
+        <div class="hidden md:inline-flex">
             <a href="/files/Nicholas%20Ng.pdf" class="bg-on-surface text-surface px-6 py-3 font-button text-button uppercase hover:bg-primary-container hover:text-on-primary-container transition-colors border border-on-surface focus-visible:outline-2 focus-visible:outline-primary focus-visible:outline-offset-2">
                 DOWNLOAD CV
             </a>
@@ -14,7 +14,7 @@
     </div>
 
     <!-- Mobile Menu Toggle -->
-    <button id="menu-toggle" class="md:hidden z-[110] flex flex-col gap-1.5 p-2" aria-label="Toggle Menu">
+    <button id="menu-toggle" type="button" class="md:hidden z-[110] flex flex-col gap-1.5 p-2" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobile-menu">
         <span class="w-8 h-1 bg-on-surface transition-transform duration-300 origin-right"></span>
         <span class="w-8 h-1 bg-on-surface transition-opacity duration-300"></span>
         <span class="w-8 h-1 bg-on-surface transition-transform duration-300 origin-right"></span>
@@ -22,7 +22,7 @@
 </nav>
 
 <!-- Mobile Menu Overlay -->
-<div id="mobile-menu" class="fixed inset-0 bg-primary-container z-[90] translate-x-full transition-transform duration-500 flex flex-col items-center justify-center p-gutter">
+<div id="mobile-menu" class="fixed inset-0 bg-primary-container z-[90] translate-x-full transition-transform duration-500 flex flex-col items-center justify-center p-gutter" aria-hidden="true" inert>
     <div class="flex flex-col gap-8 text-center">
         {{ range .Site.Menus.header }}
         <a class="mobile-nav-link font-headline-xl text-headline-xl text-on-primary-container hover:italic uppercase" href="{{ .URL }}">{{ .Name }}</a>
@@ -39,6 +39,9 @@
 
     function toggleMenu() {
         isOpen = !isOpen;
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+        mobileMenu.setAttribute('aria-hidden', String(!isOpen));
+        mobileMenu.inert = !isOpen;
         if (isOpen) {
             mobileMenu.classList.remove('translate-x-full');
             document.body.style.overflow = 'hidden';
@@ -60,5 +63,12 @@
         link.addEventListener('click', () => {
             if (isOpen) toggleMenu();
         });
+    });
+
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && isOpen) {
+            toggleMenu();
+            menuToggle.focus();
+        }
     });
 </script>
