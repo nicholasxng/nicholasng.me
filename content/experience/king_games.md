@@ -11,7 +11,7 @@ tags: ["Agile Coaching", "Loyalty Programs", "Cross-functional Leadership"]
 cardColSpan: "md:col-span-4"
 cardBgClass: "bg-primary-container text-on-primary-container"
 ---
-### King Games Levels Up: Leading the Charge in Player Loyalty and Engagement
+# King Games Levels Up: Leading the Charge in Player Loyalty and Engagement
 
 Leading the launch of King Games' inaugural loyalty program, I focused on leveraging three key value propositions to enhance our flagship title, Candy Crush: increasing player retention, boosting monetization opportunities, and gathering valuable player insights. By rewarding continuous play, the program significantly heightened player engagement and retention, encouraging deeper and more frequent interactions with the game.
 

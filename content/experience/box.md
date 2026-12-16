@@ -15,7 +15,7 @@ showImpact: true
 #impact_value: "15%"
 #impact_label: "EFFICIENCY UP"
 ---
-### Revamping Infrastructure: Pioneering Box.com's Hardware Engineering Revolution
+# Revamping Infrastructure: Pioneering Box.com's Hardware Engineering Revolution
 
 Facing significant challenges with decentralized hardware design and procurement processes, such as inconsistency, increased costs, and supply chain complications, my role at Box.com as a Hardware Engineering TPM was pivotal in transforming our infrastructure to support expansive cloud storage services. I led the strategic centralization of hardware operations, unifying over 30 hardware configurations across 50 platforms, which enhanced system reliability and scalability, preparing Box for future growth.
 

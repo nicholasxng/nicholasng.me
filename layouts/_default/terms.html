@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.LanguageCode | default "en" }}">
+<head>
+  {{ partial "head.html" . }}
+  {{ partial "head_custom.html" . }}
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md antialiased pt-24 selection:bg-primary-container selection:text-on-primary-container">
+  {{ partial "header.html" . }}
+  <main class="flex-grow w-full max-w-container-max mx-auto px-gutter py-section-gap">
+    <h1 class="font-headline-xl text-headline-xl text-on-surface mb-stack-md">{{ .Title }}</h1>
+    <ul class="font-body-lg text-body-lg space-y-4">
+      {{ range .Pages }}
+      <li><a class="text-primary hover:underline hover:text-on-surface transition-colors" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+      {{ end }}
+    </ul>
+  </main>
+  {{ partial "footer.html" . }}
+  {{ partial "base-foot.html" . }}
+</body>
+</html>

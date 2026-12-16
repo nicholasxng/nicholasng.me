@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ .Site.LanguageCode }}">
+<html lang="{{ .Site.LanguageCode | default "en" }}">
 <head>
     {{ partial "head.html" . }}
     {{ partial "head_custom.html" . }}
@@ -21,7 +21,7 @@
     {{ partial "base-foot.html" . }}
 
     <style>
-        .experience-content h3:first-of-type {
+        .experience-content h1:first-of-type {
             font-family: 'Epilogue', sans-serif;
             font-size: 3rem;
             line-height: 1.2;
@@ -43,7 +43,7 @@
         }
 
         @media (max-width: 768px) {
-            .experience-content h3:first-of-type {
+            .experience-content h1:first-of-type {
                 font-size: 2.25rem;
                 margin-bottom: 2rem;
             }

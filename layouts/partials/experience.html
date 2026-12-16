@@ -10,9 +10,9 @@
             </a> --> 
         </div>
         <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
-            {{ $xp := (where .Site.RegularPages.ByDate.Reverse "Type" "experience") }}
+            {{ $xp := (where .Site.RegularPages.ByWeight.Reverse "Type" "experience") }}
             
-            {{ range $index, $element := first 4 $xp }}
+            {{ range $index, $element := first (.Site.Params.homepageExperienceCount | default 4) $xp }}
                 {{ $colSpan := .Params.cardColSpan | default "md:col-span-6" }}
                 {{ $bgClass := .Params.cardBgClass | default "bg-surface text-on-surface" }}
                 {{ $icon := .Params.cardIcon | default "" }}
